@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import swaggerUi from "swagger-ui-express";
@@ -19,5 +20,7 @@ app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.listen(PORT, () => {
   console.log(`🚀 Servidor rodando na porta ${PORT}`);
-  console.log(`📄 Documentação da API disponível em http://localhost:${PORT}/api-docs`);
+  console.log(
+    `📄 Documentação da API disponível em http://localhost:${PORT}/api-docs`
+  );
 });
